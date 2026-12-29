@@ -31,6 +31,7 @@ if (planetSystem) {
   let tilt = 0.48;
   let dragging = false;
   let moved = false;
+  let pressedControl = null;
   let lastX = 0;
   let lastY = 0;
   let previousTime = 0;
@@ -39,6 +40,7 @@ if (planetSystem) {
   space.addEventListener("pointerdown", (event) => {
     dragging = true;
     moved = false;
+    pressedControl = event.target.closest(".planet, .central-star");
     lastX = event.clientX;
     lastY = event.clientY;
     space.classList.add("is-dragging");
@@ -87,10 +89,15 @@ if (planetSystem) {
       event.preventDefault();
       event.stopPropagation();
       moved = false;
+      pressedControl = null;
       return;
     }
-    const selected = event.target.closest(".planet");
-    const starSelected = event.target.closest(".central-star");
+    // Il trascinamento cattura gli eventi sul contenitore: conserviamo
+    // il pulsante premuto all'inizio per riconoscere correttamente il click.
+    const clickedControl = pressedControl || event.target.closest(".planet, .central-star");
+    pressedControl = null;
+    const selected = clickedControl && clickedControl.closest(".planet");
+    const starSelected = clickedControl && clickedControl.closest(".central-star");
     if (selected) {
       planets.forEach(({ element }) => {
         const active = element === selected;
