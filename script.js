@@ -70,15 +70,15 @@ if (planetSystem) {
   const planetDetails = new Map([
     [planetSystem.querySelector(".planet-one"), {
       title: "Errori e Mancanze 1",
-      description: "Il primo romanzo: il punto da cui prende forma l’universo narrativo di Errori e Mancanze."
+      description: "Non giustificarti per gli errori, accetta il colpo, perdonati e riparti."
     }],
     [planetSystem.querySelector(".planet-two"), {
       title: "Errori e Mancanze 2",
-      description: "Questo pianeta è ancora in attesa. Stato attuale: non ancora iniziato."
+      description: "Owen sta riposando."
     }],
     [planetSystem.querySelector(".planet-three"), {
       title: "Errori e Mancanze 3",
-      description: "Anche questo pianeta deve ancora iniziare il suo viaggio. Stato attuale: non ancora iniziato."
+      description: "Owen sta riposando."
     }]
   ]);
 
