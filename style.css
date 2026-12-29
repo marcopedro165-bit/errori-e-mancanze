@@ -173,3 +173,41 @@ a { color: inherit; text-decoration: none; }
   .planet-two { right:-5px; }
   .planet-three { left:8%; }
 }
+
+
+/* Sistema planetario 3D interattivo */
+.planet-system { position:relative; width:min(100%,980px); height:640px; margin:25px auto 0; overflow:hidden; perspective:1100px; }
+.planet-space { position:absolute; inset:0; transform-style:preserve-3d; cursor:grab; touch-action:none; user-select:none; -webkit-user-select:none; }
+.planet-space.is-dragging { cursor:grabbing; }
+.planet-system .orbit { position:absolute; left:50%; top:50%; border:1px solid rgba(220,194,151,.22); border-radius:50%; transform:translate(-50%,-50%) rotateX(68deg); pointer-events:none; box-shadow:0 0 18px rgba(205,174,124,.04); }
+.planet-system .orbit-one { width:330px; height:330px; }
+.planet-system .orbit-two { width:560px; height:560px; }
+.planet-system .orbit-three { width:790px; height:790px; }
+.planet-system .central-star { z-index:20; width:124px; height:124px; transform:translate(-50%,-50%); }
+.planet { position:absolute; left:50%; top:50%; z-index:10; width:150px; height:150px; min-height:0; padding:16px 8px; border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#f2eee6; cursor:pointer; border:1px solid rgba(231,211,179,.55); box-shadow:inset -22px -18px 34px rgba(0,0,0,.68),inset 9px 8px 18px rgba(255,255,255,.14),0 12px 30px rgba(0,0,0,.42); transition:filter .25s ease, box-shadow .25s ease; will-change:transform; }
+.planet-one { background:radial-gradient(ellipse at 29% 24%,#d2bd91 0,#a17b4d 22%,#65503a 54%,#211b16 82%); }
+.planet-two { background:radial-gradient(ellipse at 29% 24%,#c2d0cb 0,#748984 23%,#3e514f 55%,#17201f 84%); }
+.planet-three { background:radial-gradient(ellipse at 29% 24%,#c1a8ca 0,#887194 23%,#51415c 55%,#211b28 84%); }
+.planet:before { content:""; position:absolute; inset:7% 9% 12% 7%; border-radius:50%; background:repeating-linear-gradient(165deg,transparent 0 17px,rgba(255,255,255,.055) 18px 21px,transparent 22px 35px); opacity:.7; pointer-events:none; }
+.planet:hover, .planet.is-selected { filter:brightness(1.2); box-shadow:inset -22px -18px 34px rgba(0,0,0,.58),inset 9px 8px 18px rgba(255,255,255,.2),0 0 0 3px rgba(226,198,154,.4),0 0 38px rgba(211,177,122,.24); }
+.planet:focus-visible { outline:2px solid #e6c98e; outline-offset:6px; }
+.planet-number,.planet-title,.planet-caption { position:relative; z-index:1; }
+.planet-number { color:#f0d7ac; font-size:8px; letter-spacing:.17em; }
+.planet-title { margin:9px 0 7px; color:#fffaf0; font:500 19px/1.05 "Playfair Display",serif; }
+.planet-caption { color:#e4d9c8; font-size:9px; line-height:1.4; }
+.planet-instruction { position:absolute; left:0; right:0; bottom:12px; margin:0; text-align:center; color:#9e9689; font-size:8px; letter-spacing:.16em; pointer-events:none; }
+@media (max-width:760px) {
+  .planet-system { height:560px; }
+  .planet-system .orbit-one { width:220px; height:220px; }
+  .planet-system .orbit-two { width:370px; height:370px; }
+  .planet-system .orbit-three { width:520px; height:520px; }
+  .planet-system .central-star { width:88px; height:88px; font-size:7px; }
+  .planet { width:112px; height:112px; padding:10px 5px; }
+  .planet-title { font-size:14px; margin:7px 0 5px; }
+  .planet-number { font-size:6px; }
+  .planet-caption { font-size:7px; }
+  .planet-instruction { font-size:7px; bottom:5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .planet { transition:none; }
+}
