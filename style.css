@@ -263,3 +263,14 @@ a { color: inherit; text-decoration: none; }
 .hope-symbol { width:76px; height:64px; margin:24px 0 18px; color:#d5b27b; filter:drop-shadow(0 0 12px rgba(213,178,123,.22)); }
 .hope-symbol svg { display:block; width:100%; height:100%; overflow:visible; }
 @media (max-width:760px) { .hope-symbol { width:66px; height:56px; margin:20px 0 16px; } }
+
+
+/* Composizione della sezione comunità: simbolo a sinistra del testo */
+.community { grid-template-columns: 1fr .65fr 1.5fr; align-items:center; }
+.community .hope-symbol { width:clamp(110px,14vw,190px); height:auto; margin:0 auto; }
+.community-content { min-width:0; }
+@media (max-width:760px) {
+  .community { grid-template-columns:1fr; gap:22px; }
+  .community .hope-symbol { width:100px; height:84px; margin:0; justify-self:start; }
+  .community-content h2 { margin-top:22px; }
+}
