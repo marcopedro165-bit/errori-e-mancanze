@@ -44,7 +44,7 @@ if (planetSystem) {
     lastX = event.clientX;
     lastY = event.clientY;
     space.classList.add("is-dragging");
-    space.setPointerCapture(event.pointerId);
+    (pressedControl || space).setPointerCapture(event.pointerId);
   });
 
   space.addEventListener("pointermove", (event) => {
