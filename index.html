@@ -119,26 +119,29 @@
         <p class="eyebrow">Una storia che continua</p>
         <h2>Un <em>Universo</em><br>a portata di pagine</h2>
         <p class="universe-description">Un progetto che può crescere attraverso storie, esperienze e nuovi linguaggi.</p>
-        <div class="planet-system" aria-label="L'universo narrativo di Errori e Mancanze, formato da tre romanzi intorno a una stella centrale">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="orbit orbit-three"></div>
-          <div class="central-star"><span>ERRORI<br>E MANCANZE</span></div>
-          <article class="planet planet-one">
-            <span class="planet-number">PIANETA 01</span>
-            <h3>Errori e<br>Mancanze 1</h3>
-            <p>Primo romanzo</p>
-          </article>
-          <article class="planet planet-two">
-            <span class="planet-number">PIANETA 02</span>
-            <h3>Errori e<br>Mancanze 2</h3>
-            <p class="planet-status">Non ancora iniziato</p>
-          </article>
-          <article class="planet planet-three">
-            <span class="planet-number">PIANETA 03</span>
-            <h3>Errori e<br>Mancanze 3</h3>
-            <p class="planet-status">Non ancora iniziato</p>
-          </article>
+        <div class="planet-system" id="planet-system" aria-label="Sistema planetario interattivo di Errori e Mancanze">
+          <div class="planet-space" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="central-star"><span>ERRORI<br>E MANCANZE</span></div>
+            <button class="planet planet-one" type="button" aria-pressed="false" aria-label="Pianeta 1, Errori e Mancanze 1">
+              <span class="planet-number">PIANETA 01</span>
+              <span class="planet-title">Errori e<br>Mancanze 1</span>
+              <span class="planet-caption">Primo romanzo</span>
+            </button>
+            <button class="planet planet-two" type="button" aria-pressed="false" aria-label="Pianeta 2, Errori e Mancanze 2, non ancora iniziato">
+              <span class="planet-number">PIANETA 02</span>
+              <span class="planet-title">Errori e<br>Mancanze 2</span>
+              <span class="planet-caption">Non ancora iniziato</span>
+            </button>
+            <button class="planet planet-three" type="button" aria-pressed="false" aria-label="Pianeta 3, Errori e Mancanze 3, non ancora iniziato">
+              <span class="planet-number">PIANETA 03</span>
+              <span class="planet-title">Errori e<br>Mancanze 3</span>
+              <span class="planet-caption">Non ancora iniziato</span>
+            </button>
+          </div>
+          <p class="planet-instruction">TRASCINA PER RUOTARE L’UNIVERSO · SELEZIONA UN PIANETA</p>
         </div>
       </div>
     </section>
