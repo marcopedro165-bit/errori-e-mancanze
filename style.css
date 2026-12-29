@@ -136,3 +136,40 @@ a { color: inherit; text-decoration: none; }
 
 /* Fotografia reale delle due scatole delle attività */
 .activity-feature-image { display:block; width:100%; max-height:620px; object-fit:contain; background:#0d0d0c; border:1px solid var(--line); margin:0 0 28px; }
+
+
+/* Sistema dei tre pianeti dell'universo Errori e Mancanze */
+.planet-system { position:relative; width:min(100%,900px); height:590px; margin:30px auto 0; isolation:isolate; }
+.planet-system .orbit { position:absolute; left:50%; top:50%; border:1px solid rgba(202,177,133,.22); border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; }
+.planet-system .orbit-one { width:390px; height:230px; }
+.planet-system .orbit-two { width:610px; height:360px; transform:translate(-50%,-50%) rotate(-24deg); }
+.planet-system .orbit-three { width:820px; height:500px; transform:translate(-50%,-50%) rotate(18deg); }
+.central-star { position:absolute; left:50%; top:50%; width:118px; height:118px; transform:translate(-50%,-50%); display:grid; place-items:center; text-align:center; border-radius:50%; color:#211b12; background:radial-gradient(circle at 38% 35%,#fff4d5 0,#e6c98e 42%,#b58d50 72%,#76552d 100%); box-shadow:0 0 25px rgba(220,183,117,.5),0 0 75px rgba(220,183,117,.2); font-size:9px; font-weight:700; letter-spacing:.13em; line-height:1.55; }
+.planet { position:absolute; z-index:2; width:176px; min-height:176px; padding:24px 12px; border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border:1px solid rgba(221,199,164,.48); background:radial-gradient(circle at 32% 28%,#756b5a 0,#3d3932 48%,#171716 100%); box-shadow:inset -13px -15px 28px rgba(0,0,0,.5),0 12px 35px rgba(0,0,0,.3); }
+.planet-one { left:12%; top:7%; background:radial-gradient(circle at 32% 28%,#b39a75 0,#65513a 48%,#29231c 100%); }
+.planet-two { right:7%; top:28%; background:radial-gradient(circle at 32% 28%,#7d8584 0,#424a49 48%,#1d2222 100%); }
+.planet-three { left:25%; bottom:0; background:radial-gradient(circle at 32% 28%,#82708a 0,#4b4055 48%,#211c27 100%); }
+.planet-number { color:#e4c99d; font-size:8px; letter-spacing:.17em; }
+.planet h3 { margin:10px 0 7px; color:#f2eee6; font:500 20px/1.05 "Playfair Display",serif; }
+.planet p { margin:0; color:#d0c7b8; font-size:10px; line-height:1.5; }
+.planet .planet-status { color:#d9d2c7; font-size:9px; letter-spacing:.04em; }
+@media (max-width:760px) {
+  .planet-system { height:660px; max-width:520px; margin-top:10px; }
+  .planet-system .orbit-one { width:260px; height:190px; }
+  .planet-system .orbit-two { width:390px; height:330px; }
+  .planet-system .orbit-three { width:500px; height:560px; }
+  .central-star { width:88px; height:88px; font-size:7px; }
+  .planet { width:142px; min-height:142px; padding:18px 8px; }
+  .planet h3 { font-size:17px; }
+  .planet-one { left:0; top:7%; }
+  .planet-two { right:0; top:35%; }
+  .planet-three { left:12%; bottom:0; }
+}
+@media (max-width:390px) {
+  .planet-system { height:610px; }
+  .planet { width:126px; min-height:126px; }
+  .planet h3 { font-size:15px; }
+  .planet-one { left:-5px; }
+  .planet-two { right:-5px; }
+  .planet-three { left:8%; }
+}
