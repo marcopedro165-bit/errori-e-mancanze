@@ -64,6 +64,24 @@ if (planetSystem) {
   space.addEventListener("pointercancel", stopDragging);
   space.addEventListener("lostpointercapture", stopDragging);
 
+  const detailTitle = document.querySelector("#detail-title");
+  const detailDescription = document.querySelector("#detail-description");
+  const centralStar = planetSystem.querySelector(".central-star");
+  const planetDetails = new Map([
+    [planetSystem.querySelector(".planet-one"), {
+      title: "Errori e Mancanze 1",
+      description: "Il primo romanzo: il punto da cui prende forma l’universo narrativo di Errori e Mancanze."
+    }],
+    [planetSystem.querySelector(".planet-two"), {
+      title: "Errori e Mancanze 2",
+      description: "Questo pianeta è ancora in attesa. Stato attuale: non ancora iniziato."
+    }],
+    [planetSystem.querySelector(".planet-three"), {
+      title: "Errori e Mancanze 3",
+      description: "Anche questo pianeta deve ancora iniziare il suo viaggio. Stato attuale: non ancora iniziato."
+    }]
+  ]);
+
   space.addEventListener("click", (event) => {
     if (moved) {
       event.preventDefault();
@@ -72,12 +90,28 @@ if (planetSystem) {
       return;
     }
     const selected = event.target.closest(".planet");
-    if (!selected) return;
-    planets.forEach(({ element }) => {
-      const active = element === selected;
-      element.classList.toggle("is-selected", active);
-      element.setAttribute("aria-pressed", String(active));
-    });
+    const starSelected = event.target.closest(".central-star");
+    if (selected) {
+      planets.forEach(({ element }) => {
+        const active = element === selected;
+        element.classList.toggle("is-selected", active);
+        element.setAttribute("aria-pressed", String(active));
+      });
+      centralStar.setAttribute("aria-expanded", "false");
+      const details = planetDetails.get(selected);
+      if (details) {
+        detailTitle.textContent = details.title;
+        detailDescription.textContent = details.description;
+      }
+    } else if (starSelected) {
+      planets.forEach(({ element }) => {
+        element.classList.remove("is-selected");
+        element.setAttribute("aria-pressed", "false");
+      });
+      centralStar.setAttribute("aria-expanded", "true");
+      detailTitle.textContent = "Errori e Mancanze";
+      detailDescription.textContent = "Un universo nato da una storia e destinato a crescere attraverso romanzi, esperienze e nuovi linguaggi.";
+    }
   });
 
   function animatePlanets(time) {
