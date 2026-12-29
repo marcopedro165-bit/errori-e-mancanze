@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#381717"/><stop offset="1" stop-color="#090909"/></linearGradient><linearGradient id="box" x2="1" y2="1"><stop stop-color="#303030"/><stop offset="1" stop-color="#090909"/></linearGradient></defs>
+<rect width="720" height="470" fill="url(#bg)"/><circle cx="170" cy="210" r="155" fill="#a32323" opacity=".12"/>
+<path d="M75 354 284 254 501 335 290 443Z" fill="#080808" opacity=".7"/>
+<path d="M175 168 363 112 555 183 362 250Z" fill="#55504a" stroke="#bcae9a" stroke-width="2"/>
+<path d="M175 168 362 250 362 419 175 335Z" fill="url(#box)" stroke="#766b5b" stroke-width="2"/>
+<path d="M362 250 555 183 555 351 362 419Z" fill="#151515" stroke="#766b5b" stroke-width="2"/>
+<path d="M330 123 387 105 438 124 381 145Z" fill="#0b0b0b" stroke="#a99b84" stroke-width="2"/>
+<path d="M381 145 381 170" stroke="#a99b84" stroke-width="2"/>
+<circle cx="270" cy="285" r="55" fill="none" stroke="#a52a2a" stroke-width="2"/>
+<path d="M270 328V259m0 22-24-24m24 13 27-29m-27 4-2-29m2 47-31 8m31-19 30 10" stroke="#d7d0c4" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="270" y="357" text-anchor="middle" fill="#f1ece4" font-family="Georgia,serif" font-size="17" letter-spacing="2">UNA LETTERA</text>
+<text x="270" y="379" text-anchor="middle" fill="#d2c7b5" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">PER L'ERRORE</text>
+<path d="M310 92 325 40 410 18 394 81Z" fill="#e7e0d4" stroke="#b5a995" stroke-width="2"/>
+<text x="365" y="57" text-anchor="middle" fill="#171717" font-family="Georgia,serif" font-size="14">Il mio errore...</text>
+<text x="365" y="75" text-anchor="middle" fill="#171717" font-family="Georgia,serif" font-size="15">♡</text>
+<text x="42" y="438" fill="#d7c9b5" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">PROGETTO CONCETTUALE · 01</text>
+</svg>
