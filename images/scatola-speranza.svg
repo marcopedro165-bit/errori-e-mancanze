@@ -1,17 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470">
-<defs><linearGradient id="bg2" x2="1" y2="1"><stop stop-color="#ded9cf"/><stop offset="1" stop-color="#77736d"/></linearGradient><linearGradient id="box2" x2="1" y2="1"><stop stop-color="#e6e1d8"/><stop offset="1" stop-color="#aaa49a"/></linearGradient></defs>
-<rect width="720" height="470" fill="url(#bg2)"/>
-<path d="M0 390 210 305 430 390 220 470Z" fill="#353330" opacity=".22"/>
-<path d="M160 180 360 112 560 184 360 260Z" fill="#f2eee7" stroke="#5f5a53" stroke-width="2"/>
-<path d="M160 180 360 260 360 420 160 338Z" fill="url(#box2)" stroke="#777168" stroke-width="2"/>
-<path d="M360 260 560 184 560 343 360 420Z" fill="#c6c0b6" stroke="#777168" stroke-width="2"/>
-<path d="M320 129 399 102 452 121 374 150Z" fill="#272522" stroke="#5e5952" stroke-width="2"/>
-<path d="M374 150V174" stroke="#5e5952" stroke-width="2"/>
-<text x="260" y="288" text-anchor="middle" fill="#252320" font-family="Georgia,serif" font-size="25">Una speranza</text>
-<text x="260" y="320" text-anchor="middle" fill="#252320" font-family="Georgia,serif" font-size="20">per me</text>
-<path d="M260 348c-18-15-34-31-34-45 0-22 28-29 34-7 7-22 35-15 35 7 0 14-17 30-35 45Z" fill="none" stroke="#4d473f" stroke-width="3"/>
-<path d="M425 309v-65m0 25-23-23m23 12 23-26m-23 42-29 7m29-17 28 10" stroke="#514b43" stroke-width="3" fill="none" stroke-linecap="round"/>
-<text x="425" y="344" text-anchor="middle" fill="#34312c" font-family="Georgia,serif" font-size="15">AUGURA</text>
-<text x="425" y="364" text-anchor="middle" fill="#34312c" font-family="Georgia,serif" font-size="15">UNA SPERANZA</text>
-<text x="42" y="438" fill="#33302b" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">PROGETTO CONCETTUALE · 02</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" role="img" aria-labelledby="t d">
+<title id="t">Scatola Augura una speranza a te stesso</title><desc id="d">Proposta di scatola rigida color avorio opaco con fessura superiore, albero spoglio e scritta elegante.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#37332e"/><stop offset=".55" stop-color="#171615"/><stop offset="1" stop-color="#070707"/></linearGradient>
+ <linearGradient id="front" x2="0" y2="1"><stop stop-color="#e4ddd0"/><stop offset="1" stop-color="#aaa092"/></linearGradient>
+ <linearGradient id="side" x2="1" y2="0"><stop stop-color="#888073"/><stop offset="1" stop-color="#c5bbaa"/></linearGradient>
+ <linearGradient id="top" x2="0" y2="1"><stop stop-color="#f0e9dc"/><stop offset="1" stop-color="#c6bdaf"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .08 0"/></filter>
+</defs>
+<rect width="960" height="620" fill="url(#bg)"/><path d="M0 470H960V620H0Z" fill="#090909"/><ellipse cx="490" cy="500" rx="390" ry="70" fill="#000" opacity=".8" filter="url(#shadow)"/>
+<g opacity=".2" stroke="#d7ccbb" fill="none" stroke-width="2"><path d="M120 470V300m0 85-55-55m55 20 60-70m-60 125-80-15m80 0 70-35m-70-50-8-75m8 75 55-95"/></g>
+<g>
+ <path d="M180 248 650 210 805 282 334 329Z" fill="url(#top)" stroke="#f4eee3" stroke-width="2"/>
+ <path d="M180 248 334 329 334 540 180 456Z" fill="url(#side)" stroke="#81786b" stroke-width="2"/>
+ <path d="M334 329 805 282 805 494 334 540Z" fill="url(#front)" stroke="#f4eee3" stroke-width="2"/>
+ <path d="M180 248 650 210 805 282 334 329Z" fill="url(#grain)" opacity=".2"/>
+ <path d="M410 282 604 266 670 296 472 315Z" fill="#24211e" stroke="#81786b" stroke-width="3"/>
+ <path d="M426 284 603 270 650 291 473 307Z" fill="#090909"/>
+ <path d="M334 329 805 282" stroke="#fff" opacity=".4" stroke-width="2"/>
+ <g fill="#171513" text-anchor="middle" font-family="Georgia,serif">
+  <text x="570" y="376" font-size="30" letter-spacing="2">AUGURA</text>
+  <text x="570" y="418" font-size="30" letter-spacing="2">UNA SPERANZA</text>
+  <text x="570" y="460" font-size="30" letter-spacing="2">A TE STESSO</text>
+ </g>
+ <path d="M424 475Q565 495 707 469" fill="none" stroke="#922626" stroke-width="4"/>
+ <g transform="translate(570 505)" fill="none" stroke="#29241e" stroke-width="2.1" stroke-linecap="round">
+  <path d="M0 0V-28m0 10-28-25m28 25 27-32m-27 12-47-3m47 3 48-12m-48-7-8-35m8 35 25-43m-25 43-34-47m34 47 44-37"/>
+ </g>
+ <text x="570" y="530" text-anchor="middle" fill="#29241e" font-family="Georgia,serif" font-size="15" letter-spacing="4">ERRORI E MANCANZE</text>
+ <text x="257" y="395" transform="rotate(-28 257 395)" text-anchor="middle" fill="#29241e" font-family="Georgia,serif" font-size="16" letter-spacing="3">E&amp;M</text>
+</g>
+<rect width="960" height="620" filter="url(#grain)" opacity=".12"/>
+<text x="480" y="585" text-anchor="middle" fill="#c9b99a" font-family="Arial,sans-serif" font-size="11" letter-spacing="4" opacity=".8">PROPOSTA DI ALLESTIMENTO · PROGETTO 02</text>
 </svg>
