@@ -257,3 +257,9 @@ a { color: inherit; text-decoration: none; }
   .register-list { grid-template-columns:1fr; gap:8px; }
   .register-item { padding:12px; }
 }
+
+
+/* Simbolo di speranza nella sezione comunità */
+.hope-symbol { width:76px; height:64px; margin:24px 0 18px; color:#d5b27b; filter:drop-shadow(0 0 12px rgba(213,178,123,.22)); }
+.hope-symbol svg { display:block; width:100%; height:100%; overflow:visible; }
+@media (max-width:760px) { .hope-symbol { width:66px; height:56px; margin:20px 0 16px; } }
