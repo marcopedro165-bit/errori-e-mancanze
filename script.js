@@ -117,7 +117,7 @@ if (planetSystem) {
       });
       centralStar.setAttribute("aria-expanded", "true");
       detailTitle.textContent = "Errori e Mancanze";
-      detailDescription.textContent = "Un universo nato da una storia e destinato a crescere attraverso romanzi, esperienze e nuovi linguaggi.";
+      detailDescription.textContent = "Che questo universo diventi una città in cui riflettere, sbagliare, piangere e rialzarsi, senza la fretta che il nostro universo ci impone.";
     }
   });
 
