@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://marcopedro165-bit.github.io/errori-e-mancanze/sitemap.xml
+Sitemap: https://marcopedro165-bit.github.io/errori-e-mancanze/sitemap.txt
